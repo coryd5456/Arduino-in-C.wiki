@@ -1,0 +1,1 @@
+Throughout the documentation you'll find a lot of strange declarations. Such as DDRB,ASIC, PORTB,TCCR0A, TIMSK0, and many more.
