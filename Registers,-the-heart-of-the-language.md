@@ -32,19 +32,26 @@ Note that you only need to identify that the pin is writable in DDRB one time at
 
 1: You can write to all 8 bits at once via hex.
 
-   DDRB = 0xFF; // 0xFF is hex for 1111 1111. meaning that all of the bits are high now. 
-   PORTB = 0xFF; // makes every pin connected to PORTB high. 
+   `DDRB = 0xFF; // 0xFF is hex for 1111 1111. meaning that all of the bits are high now. `
+
+   `PORTB = 0xFF; // makes every pin connected to PORTB high.`
+ 
 2: You can write to all 8 bits at once via binary.
    
-   DDRB = 0b11111111; //  meaning that all of the bits are high now. 
-   PORTB = 0b11111111; // makes every pin connected to PORTB high. 
+  ` DDRB = 0b11111111; //  meaning that all of the bits are high now. `
+
+   `PORTB = 0b11111111; // makes every pin connected to PORTB high. `
+
 3: You can write to each bit individually as we did before using an OR statement. 
 
-  DDRB = (1 << DDD0)|(1 << DDD1)|(1 << DDD2)|(1 << DDD3)|(1 << DDD4)|(1 << DDD5)|(1 << DDD6)|(1 << DDD7);
-  PORTB = (1 << PORTD0)|(1 << PORTD1)|(1 << PORTD2)|(1 << PORTD3)|(1 << PORTD4)|(1 << PORTD5)|(1 << PORTD6)|(1 << PORTD7);
+  `DDRB = (1 << DDD0)|(1 << DDD1)|(1 << DDD2)|(1 << DDD3)|(1 << DDD4)|(1 << DDD5)|(1 << DDD6)|(1 << DDD7);`
+
+  `PORTB = (1 << PORTD0)|(1 << PORTD1)|(1 << PORTD2)|(1 << PORTD3)|(1 << PORTD4)|(1 << PORTD5)|(1 << PORTD6)|(1 << PORTD7);`
 
 In my signal generator example I used a resistor later to convert each pin into a specific voltage. Now if you are like me, it's hard to convert your decimal math to binary. In that case I recommend to you the unsigned 8-bit integer data type uint8_t. Which is an integer in 8 bits. Thus, the code uint8_t b = 200; has the stored result 0b11001000. Thus we can very quickly write base 10 values to our registers.
 
 `uint8_t val = 200;`
+
 `DDRD = 0xFF;`
+
 `PORTD = val;`
