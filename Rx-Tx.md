@@ -1,0 +1,4 @@
+The rx and tx pins are pretty important as they are how you perform serial communication to get the chip to talk to the computer. Fun fact, the tx/rx pins at digital pins 0 and 1 on the arduino uno and nano happen to be the same as the ones connected to your PC when you upload the code to it. Thus, you can watch the data being uploaded and transmitted by connecting your scope to pin 1 or pin 0.
+
+The tx and rx register happen to be the same. It also acts as a buffer, you load in an 8 bit number to it, and it will transmit automatically starting from the least significant bit (LSB) to the most significant bit (MSB). Thus, when you watch this on your scope it may look backwards as you will see the smallest bit first and the largest bit last. 
+ 
