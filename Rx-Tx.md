@@ -19,3 +19,11 @@ CPOL = 1 CPHA = 1 Setup (falling edge)
 The Special function register SPCR contains all of the SPI Control.
 
 ////////////NOTES CH19 ////////////////
+
+
+
+Code example for writing in C for wiki
+``` C
+USR0 = 0b11001101;
+PORTD = (1<<PORTD5)|(1<<PORTD6);
+```
